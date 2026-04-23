@@ -1,0 +1,30 @@
+{
+  "name": "@storyspark/api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "dist/server.js",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "build": "tsc -b",
+    "start": "node dist/server.js",
+    "lint": "eslint src --max-warnings=0",
+    "typecheck": "tsc -b --pretty false",
+    "test": "tsx --test src/**/*.test.ts"
+  },
+  "dependencies": {
+    "@fastify/rate-limit": "^10.3.0",
+    "@fastify/sensible": "^6.0.3",
+    "@storyspark/core": "0.1.0",
+    "@storyspark/db": "0.1.0",
+    "bcryptjs": "^2.4.3",
+    "fastify": "^5.2.1",
+    "jose": "^5.9.6",
+    "pino-pretty": "^13.0.0",
+    "zod": "^3.24.3"
+  },
+  "devDependencies": {
+    "@types/bcryptjs": "^2.4.6",
+    "tsx": "^4.19.4"
+  }
+}
